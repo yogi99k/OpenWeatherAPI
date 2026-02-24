@@ -1,0 +1,1 @@
+https://openweathermap.org/api/one-call-3?collection=one_call_api_3.0
